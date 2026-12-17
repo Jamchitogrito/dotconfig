@@ -1,0 +1,11 @@
+{
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/fastfetch/images/*",
+    "width": 30
+  },
+  "modules": [
+    
+  ]
+
+}
